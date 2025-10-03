@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Recipe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-image"></div>
+  <div class="content-wrapper">
+    <div class="container">
+      <h1>Interactive AI-Powered Recipe Finder</h1>
+      <form id="search-form">
+        <input
+          type="text"
+          id="ingredient-input"
+          placeholder="Enter ingredients, e.g. chicken, tomato, garlic"
+          required
+        />
+        <button type="submit" id="search-button">Search Recipes</button>
+      </form>
+      <div id="message"></div>
+      <div id="loader"></div>
+      <div id="recipes"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
